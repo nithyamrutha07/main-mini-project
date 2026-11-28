@@ -77,7 +77,7 @@ def main():
 
             cv2.imshow("Hand Detection", frame)
 
-            if cv2.waitKey(1) & 0xFF == ord('q'):
+            if cv2.waitKey(1) & 0xFF == 27:
                 break
 
     cap.release()
